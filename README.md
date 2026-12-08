@@ -9,13 +9,13 @@ senior singles programs. It counts technical-panel `<` and `<<` calls.
 
 ## Files
 
-- [skating_supplement.ipynb](skating-jump-analysis/skating_supplement.ipynb): the concise analysis with
+- [skating_supplement.ipynb](skating_supplement.ipynb): the concise analysis with
   saved results and the full Matplotlib code in a folded cell.
-- [skating_supplement.pdf](skating-jump-analysis/skating_supplement.pdf): the two-page version.
-- [skating_analysis.ipynb](skating-jump-analysis/skating_analysis.ipynb): the full working analysis,
+- [skating_supplement.pdf](skating_supplement.pdf): the two-page version.
+- [skating_analysis.ipynb](skating_analysis.ipynb): the full working analysis,
   including count checks, bootstrap diagnostics, regression models and selection
   checks.
-- [requirements.txt](skating-jump-analysis/requirements.txt): the Python packages needed to run the analysis.
+- [requirements.txt](requirements.txt): the Python packages needed to run the analysis.
 
 The bootstrap samples skaters with replacement, keeping each skater's jumps
 together. It uses 2,000 draws and seed 42. Two linear probability models check the
@@ -26,7 +26,6 @@ together. It uses 2,000 draws and seed 42. Two linear probability models check t
 Use Python 3. From the repository root, run:
 
 ```bash
-cd skating-jump-analysis
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt jupyterlab
